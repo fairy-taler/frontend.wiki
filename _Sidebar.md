@@ -12,7 +12,7 @@
    </ul> 
 <h1>:open_hands: 그룹 룰 </h1> 
    <ul>
-    <li><a href="/"> :star: JAVA 코딩 컨벤션 </a></li>
+    <li><a href="[/](https://github.com/fairy-taler/frontend-service/wiki/JAVA-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)"> :star: JAVA 코딩 컨벤션 </a></li>
     <li><a href="/"> :smiley_cat: PR규칙 </a></li>
     <li><a href="/"> :joy_cat: Commit 규칙 </a></li>
    </ul> 
